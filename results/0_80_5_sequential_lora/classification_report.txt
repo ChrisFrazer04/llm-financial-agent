@@ -1,0 +1,19 @@
+Overall Accuracy: 269/708 = 0.3799
+
+Classification Report:
+              precision    recall  f1-score   support
+
+         BUY       0.30      0.33      0.31       205
+        HOLD       0.43      0.66      0.52       296
+        SELL       0.23      0.03      0.06       207
+
+    accuracy                           0.38       708
+   macro avg       0.32      0.34      0.30       708
+weighted avg       0.33      0.38      0.33       708
+
+Confusion Matrix:
+Pred →             BUY      HOLD      SELL   UNKNOWN
+         BUY        67       120        18         0
+        HOLD        96       195         5         0
+        SELL        63       137         7         0
+     UNKNOWN         0         0         0         0

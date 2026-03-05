@@ -1,0 +1,73 @@
+{
+  "accuracy": 0.3714689265536723,
+  "correct": 263,
+  "total": 708,
+  "unknown_predictions": 0,
+  "classification_report": {
+    "BUY": {
+      "precision": 0.2949061662198391,
+      "recall": 0.5365853658536586,
+      "f1-score": 0.3806228373702422,
+      "support": 205.0
+    },
+    "HOLD": {
+      "precision": 0.45671641791044776,
+      "recall": 0.5168918918918919,
+      "f1-score": 0.4849445324881141,
+      "support": 296.0
+    },
+    "SELL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 207.0
+    },
+    "accuracy": 0.3714689265536723,
+    "macro avg": {
+      "precision": 0.2505408613767623,
+      "recall": 0.35115908591518347,
+      "f1-score": 0.28852245661945214,
+      "support": 708.0
+    },
+    "weighted avg": {
+      "precision": 0.27633308443016885,
+      "recall": 0.3714689265536723,
+      "f1-score": 0.3129537616912167,
+      "support": 708.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "BUY",
+      "HOLD",
+      "SELL",
+      "UNKNOWN"
+    ],
+    "matrix": [
+      [
+        110,
+        95,
+        0,
+        0
+      ],
+      [
+        143,
+        153,
+        0,
+        0
+      ],
+      [
+        120,
+        87,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
